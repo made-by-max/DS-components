@@ -1,0 +1,71 @@
+/* Scoped tokens set on .card and inherited by children */
+.card {
+  --_card-bg: var(--card-default-bg);
+  --_card-border: var(--card-default-border);
+  --_card-header-color: var(--color-text-primary);
+  --_card-body-color: var(--color-text-primary);
+
+  display: flex;
+  flex-direction: column;
+  background-color: var(--_card-bg);
+  border: var(--border-width-sm) solid var(--_card-border);
+  border-radius: var(--card-default-radius);
+  box-shadow: var(--card-default-shadow);
+  overflow: hidden;
+}
+
+.header {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: var(--border-width-sm) solid var(--_card-border);
+  color: var(--_card-header-color);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body-lg);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-snug);
+}
+
+.body {
+  flex: 1;
+  padding: var(--spacing-md) var(--spacing-lg);
+  color: var(--_card-body-color);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-normal);
+}
+
+.footer {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-top: var(--border-width-sm) solid var(--_card-border);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+}
+
+/* ── Variants ── */
+.variantDefault {
+  --_card-bg: var(--card-default-bg);
+  --_card-border: var(--card-default-border);
+  --_card-header-color: var(--color-text-primary);
+  --_card-body-color: var(--color-text-primary);
+}
+
+.variantPrimary {
+  --_card-bg: var(--card-primary-bg);
+  --_card-border: var(--card-primary-border);
+  --_card-header-color: var(--card-primary-text-heading);
+  --_card-body-color: var(--card-primary-text-body);
+}
+
+.variantSecondary {
+  --_card-bg: var(--card-secondary-bg);
+  --_card-border: var(--card-secondary-border);
+  --_card-header-color: var(--card-secondary-text-heading);
+  --_card-body-color: var(--card-secondary-text-body);
+}
+
+.variantDanger {
+  --_card-bg: var(--card-danger-bg);
+  --_card-border: var(--card-danger-border);
+  --_card-header-color: var(--card-danger-text-heading);
+  --_card-body-color: var(--card-danger-text-body);
+}

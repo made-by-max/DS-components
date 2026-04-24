@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh api *)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/made-by-max/DS-tokens/main/dist/base.css\")",
+      "Bash(npm install *)",
+      "Bash(npx tsc *)",
+      "Bash(npx storybook *)"
+    ]
+  }
+}

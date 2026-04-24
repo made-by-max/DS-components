@@ -1,0 +1,106 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px var(--spacing-sm);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-medium);
+  line-height: var(--line-height-snug);
+  border-radius: var(--border-radius-full);
+  border: var(--border-width-sm) solid transparent;
+  white-space: nowrap;
+}
+
+/* ────────────────────────────────────────
+   SOLID — filled background, white text
+   (uses tinted bg + dark text for readability
+   at small sizes, matching design tokens)
+─────────────────────────────────────────── */
+
+.neutralSolid {
+  background-color: hsl(var(--neutral-10-hsl));
+  color: hsl(var(--neutral-0-hsl));
+  border-color: hsl(var(--neutral-10-hsl));
+}
+
+.redSolid {
+  background-color: hsl(var(--red-8-hsl));
+  color: hsl(var(--neutral-0-hsl));
+  border-color: hsl(var(--red-8-hsl));
+}
+
+.pinkSolid {
+  background-color: hsl(var(--pink-8-hsl));
+  color: hsl(var(--neutral-0-hsl));
+  border-color: hsl(var(--pink-8-hsl));
+}
+
+.indigoSolid {
+  background-color: var(--badge-primary-bg);
+  color: var(--badge-primary-text);
+  border-color: var(--badge-primary-border);
+}
+
+.greenSolid {
+  background-color: var(--badge-success-bg);
+  color: var(--badge-success-text);
+  border-color: var(--badge-success-border);
+}
+
+.yellowSolid {
+  background-color: var(--badge-warning-bg);
+  color: var(--badge-warning-text);
+  border-color: var(--badge-warning-border);
+}
+
+.blueSolid {
+  background-color: var(--badge-information-bg);
+  color: var(--badge-information-text);
+  border-color: var(--badge-information-border);
+}
+
+/* ────────────────────────────────────────
+   OUTLINE — transparent bg, colored border
+─────────────────────────────────────────── */
+
+.neutralOutline {
+  background-color: transparent;
+  color: hsl(var(--neutral-10-hsl));
+  border-color: hsl(var(--neutral-5-hsl));
+}
+
+.redOutline {
+  background-color: transparent;
+  color: hsl(var(--red-9-hsl));
+  border-color: hsl(var(--red-7-hsl));
+}
+
+.pinkOutline {
+  background-color: transparent;
+  color: hsl(var(--pink-9-hsl));
+  border-color: hsl(var(--pink-7-hsl));
+}
+
+.indigoOutline {
+  background-color: transparent;
+  color: hsl(var(--indigo-9-hsl));
+  border-color: hsl(var(--indigo-7-hsl));
+}
+
+.greenOutline {
+  background-color: transparent;
+  color: hsl(var(--green-9-hsl));
+  border-color: hsl(var(--green-7-hsl));
+}
+
+.yellowOutline {
+  background-color: transparent;
+  color: hsl(var(--yellow-10-hsl));
+  border-color: hsl(var(--yellow-6-hsl));
+}
+
+.blueOutline {
+  background-color: transparent;
+  color: hsl(var(--blue-9-hsl));
+  border-color: hsl(var(--blue-6-hsl));
+}

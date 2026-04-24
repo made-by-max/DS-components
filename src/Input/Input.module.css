@@ -1,0 +1,80 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.label {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text-primary);
+  line-height: var(--line-height-snug);
+}
+
+.input {
+  width: 100%;
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-snug);
+  border-radius: var(--border-radius-md);
+  border: var(--border-width-sm) solid;
+  padding: var(--spacing-sm) var(--spacing-md);
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  appearance: none;
+}
+
+/* default variant */
+.variantDefault {
+  background-color: var(--input-default-bg-idle);
+  color: var(--input-default-text-idle);
+  border-color: var(--input-default-border-idle);
+}
+.variantDefault::placeholder {
+  color: var(--input-default-text-placeholder);
+}
+.variantDefault:hover:not(:disabled) {
+  border-color: var(--input-default-border-hover);
+}
+.variantDefault:focus {
+  border-color: var(--input-default-border-focus);
+  box-shadow: 0 0 0 3px var(--input-default-ring-focus);
+  background-color: var(--input-default-bg-focus);
+}
+.variantDefault:disabled {
+  background-color: var(--input-default-bg-disabled);
+  color: var(--input-default-text-disabled);
+  border-color: var(--input-default-border-disabled);
+  cursor: not-allowed;
+}
+
+/* error variant */
+.error {
+  background-color: var(--input-error-bg-idle);
+  color: var(--input-error-text-idle);
+  border-color: var(--input-error-border-idle);
+}
+.error::placeholder {
+  color: var(--input-error-text-placeholder);
+}
+.error:hover:not(:disabled) {
+  border-color: var(--input-error-border-hover);
+}
+.error:focus {
+  border-color: var(--input-error-border-focus);
+  box-shadow: 0 0 0 3px var(--input-error-ring-focus);
+  background-color: var(--input-error-bg-focus);
+}
+
+.helper {
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body-sm);
+  color: var(--color-text-secondary);
+  line-height: var(--line-height-snug);
+}
+
+.helperError {
+  color: var(--input-error-text-helper);
+}
