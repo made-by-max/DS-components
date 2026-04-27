@@ -6,16 +6,12 @@
   font-size: var(--font-size-body-sm);
   font-weight: var(--font-weight-medium);
   line-height: var(--line-height-snug);
-  border-radius: var(--border-radius-full);
+  border-radius: var(--border-radius-xs);
   border: var(--border-width-sm) solid transparent;
   white-space: nowrap;
 }
 
-/* ────────────────────────────────────────
-   SOLID — filled background, white text
-   (uses tinted bg + dark text for readability
-   at small sizes, matching design tokens)
-─────────────────────────────────────────── */
+/* ── Solid ── */
 
 .neutralSolid {
   background-color: hsl(var(--neutral-10-hsl));
@@ -27,12 +23,6 @@
   background-color: hsl(var(--red-8-hsl));
   color: hsl(var(--neutral-0-hsl));
   border-color: hsl(var(--red-8-hsl));
-}
-
-.pinkSolid {
-  background-color: hsl(var(--pink-8-hsl));
-  color: hsl(var(--neutral-0-hsl));
-  border-color: hsl(var(--pink-8-hsl));
 }
 
 .indigoSolid {
@@ -59,9 +49,7 @@
   border-color: var(--badge-information-border);
 }
 
-/* ────────────────────────────────────────
-   OUTLINE — transparent bg, colored border
-─────────────────────────────────────────── */
+/* ── Outline ── */
 
 .neutralOutline {
   background-color: transparent;
@@ -73,12 +61,6 @@
   background-color: transparent;
   color: hsl(var(--red-9-hsl));
   border-color: hsl(var(--red-7-hsl));
-}
-
-.pinkOutline {
-  background-color: transparent;
-  color: hsl(var(--pink-9-hsl));
-  border-color: hsl(var(--pink-7-hsl));
 }
 
 .indigoOutline {

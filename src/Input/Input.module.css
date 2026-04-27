@@ -5,11 +5,11 @@
 }
 
 .label {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body-sm);
-  font-weight: var(--font-weight-medium);
+  font-family: var(--typography-body-sm-font);
+  font-size: var(--typography-body-sm-size);
+  font-weight: var(--typography-body-sm-weight);
+  line-height: var(--typography-body-sm-line-height);
   color: var(--color-text-primary);
-  line-height: var(--line-height-snug);
 }
 
 .input {
@@ -22,8 +22,13 @@
   border: var(--border-width-sm) solid;
   padding: var(--spacing-sm) var(--spacing-md);
   outline: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease;
   appearance: none;
+}
+
+.input:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
 }
 
 /* default variant */
@@ -40,7 +45,6 @@
 }
 .variantDefault:focus {
   border-color: var(--input-default-border-focus);
-  box-shadow: 0 0 0 3px var(--input-default-ring-focus);
   background-color: var(--input-default-bg-focus);
 }
 .variantDefault:disabled {
@@ -64,7 +68,6 @@
 }
 .error:focus {
   border-color: var(--input-error-border-focus);
-  box-shadow: 0 0 0 3px var(--input-error-ring-focus);
   background-color: var(--input-error-bg-focus);
 }
 

@@ -6,11 +6,11 @@
 }
 
 .label {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body-sm);
-  font-weight: var(--font-weight-medium);
+  font-family: var(--typography-body-sm-font);
+  font-size: var(--typography-body-sm-size);
+  font-weight: var(--typography-body-sm-weight);
+  line-height: var(--typography-body-sm-line-height);
   color: var(--color-text-primary);
-  line-height: var(--line-height-snug);
 }
 
 .trigger {
@@ -30,7 +30,12 @@
   padding: var(--spacing-sm) var(--spacing-md);
   cursor: pointer;
   outline: none;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease;
+}
+
+.trigger:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
 }
 
 .trigger:hover:not([data-disabled]) {
@@ -39,7 +44,6 @@
 
 .trigger:focus {
   border-color: var(--input-default-border-focus);
-  box-shadow: 0 0 0 3px var(--input-default-ring-focus);
 }
 
 .trigger[data-placeholder] {
@@ -60,7 +64,6 @@
   flex-shrink: 0;
 }
 
-/* Dropdown content */
 .content {
   background-color: var(--color-background-raised);
   border: var(--border-width-sm) solid var(--color-border-default);

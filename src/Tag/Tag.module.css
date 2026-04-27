@@ -17,6 +17,7 @@
 
 .clickable {
   cursor: pointer;
+  outline: none;
 }
 .clickable:hover {
   background-color: var(--color-background-sunken);
@@ -24,8 +25,8 @@
   color: var(--color-text-primary);
 }
 .clickable:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 2px var(--color-interactive-primary-focus-ring);
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
 }
 
 .dismiss {
@@ -41,12 +42,13 @@
   border-radius: var(--border-radius-sm);
   line-height: 1;
   flex-shrink: 0;
+  outline: none;
 }
 .dismiss:hover {
   color: var(--color-text-primary);
   background-color: var(--color-background-sunken);
 }
 .dismiss:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 2px var(--color-interactive-primary-focus-ring);
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
 }
