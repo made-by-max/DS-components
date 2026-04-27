@@ -1,3 +1,4 @@
+import React from 'react';
 import { Badge } from './Badge';
 
 const COLORS = ['neutral', 'red', 'indigo', 'green', 'yellow', 'blue'];

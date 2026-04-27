@@ -1,3 +1,4 @@
+import React from 'react';
 import { Toggle } from './Toggle';
 
 const VARIANTS = ['default', 'primary'];

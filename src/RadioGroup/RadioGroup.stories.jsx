@@ -1,3 +1,4 @@
+import React from 'react';
 import { RadioGroup, RadioItem } from './RadioGroup';
 
 const meta = {

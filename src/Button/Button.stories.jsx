@@ -1,3 +1,4 @@
+import React from 'react';
 import { Button } from './Button';
 
 const VARIANTS = ['primary', 'danger', 'default', 'default-outline', 'primary-outline', 'link', 'ghost'];

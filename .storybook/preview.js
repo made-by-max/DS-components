@@ -1,3 +1,4 @@
+import React from 'react';
 import '../src/globals.css';
 
 /** @type { import('@storybook/react-vite').Preview } */
