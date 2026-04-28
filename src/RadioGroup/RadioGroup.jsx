@@ -30,9 +30,7 @@ export function RadioItem({ value, label, disabled, id }) {
         value={value}
         id={itemId}
         disabled={disabled}
-      >
-        <RadixRadioGroup.Indicator className={styles.indicator} />
-      </RadixRadioGroup.Item>
+      />
       {label && (
         <label
           htmlFor={itemId}

@@ -52,6 +52,15 @@
     background-color: var(--color-brand-bg-default);
 }
 
+.radio[data-state="checked"]::after {
+    content: "";
+    display: block;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background-color: var(--color-neutral-text-on-primary);
+}
+
 /*.radio:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
@@ -61,14 +70,6 @@
     border-color: var(--color-neutral-bg-disabled);
     background-color: var(--color-neutral-surface-disabled);
     cursor: not-allowed;
-}
-
-.indicator {
-    display: block;
-    width: 7px;
-    height: 7px;
-    border-radius: var(--border-radius-full);
-    background-color: var(--color-neutral-text-on-primary);
 }
 
 .label {
