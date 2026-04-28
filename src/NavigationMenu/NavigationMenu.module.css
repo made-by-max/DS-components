@@ -1,101 +1,107 @@
 .root {
-  position: relative;
-  display: flex;
-  justify-content: center;
-  z-index: 10;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    z-index: 10;
 }
 
 .list {
-  display: flex;
-  align-items: center;
-  gap: var(--spacing-xs);
-  list-style: none;
-  margin: 0;
-  padding: 0;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .trigger {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--spacing-xs);
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body);
-  font-weight: var(--font-weight-medium);
-  color: var(--color-text-secondary);
-  background: none;
-  border: none;
-  border-radius: var(--border-radius-sm);
-  padding: var(--spacing-xs) var(--spacing-sm);
-  cursor: pointer;
-  outline: none;
-  transition: color 0.15s ease, background-color 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-xs);
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-neutral-text-soft);
+    background: none;
+    border: none;
+    border-radius: var(--border-radius-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    cursor: pointer;
+    outline: none;
+    transition:
+        color 0.15s ease,
+        background-color 0.15s ease;
 }
 
 .trigger:hover,
-.trigger[data-state='open'] {
-  color: var(--color-text-primary);
-  background-color: var(--color-background-subtle);
+.trigger[data-state="open"] {
+    color: var(--color-text-primary);
+    background-color: var(--color-neutral-surface-subtle);
 }
 
-.trigger:focus-visible {
+/*.trigger:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
-}
+}*/
 
 .chevron {
-  transition: transform 0.2s ease;
+    transition: transform 0.2s ease;
 }
 
-.trigger[data-state='open'] .chevron {
-  transform: rotate(180deg);
+.trigger[data-state="open"] .chevron {
+    transform: rotate(180deg);
 }
 
 .link {
-  display: block;
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body);
-  font-weight: var(--font-weight-medium);
-  color: var(--color-text-secondary);
-  text-decoration: none;
-  border-radius: var(--border-radius-sm);
-  padding: var(--spacing-xs) var(--spacing-sm);
-  outline: none;
-  transition: color 0.15s ease, background-color 0.15s ease;
+    display: block;
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-medium);
+    color: var(--color-neutral-text-soft);
+    text-decoration: none;
+    border-radius: var(--border-radius-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    outline: none;
+    transition:
+        color 0.15s ease,
+        background-color 0.15s ease;
 }
 
 .link:hover,
 .link[data-active] {
-  color: var(--color-text-primary);
-  background-color: var(--color-background-subtle);
+    color: var(--color-neutral-text-default);
+    background-color: var(--color-neutral-surface-subtle);
 }
 
-.link:focus-visible {
+/*.link:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
-}
+}*/
 
 .viewportWrapper {
-  position: absolute;
-  top: 100%;
-  left: 0;
-  width: 100%;
-  perspective: 2000px;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    perspective: 2000px;
 }
 
 .viewport {
-  position: relative;
-  background-color: var(--color-background-raised);
-  border: var(--border-width-sm) solid var(--color-border-default);
-  border-radius: var(--border-radius-md);
-  box-shadow: var(--shadow-md);
-  width: var(--radix-navigation-menu-viewport-width);
-  height: var(--radix-navigation-menu-viewport-height);
-  overflow: hidden;
-  transition: width 0.2s ease, height 0.2s ease;
-  margin-top: var(--spacing-xs);
+    position: relative;
+    background-color: var(--color-neutral-surface-raised);
+    border: var(--border-width-sm) solid var(--color-neutral-border-default);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-md);
+    width: var(--radix-navigation-menu-viewport-width);
+    height: var(--radix-navigation-menu-viewport-height);
+    overflow: hidden;
+    transition:
+        width 0.2s ease,
+        height 0.2s ease;
+    margin-top: var(--spacing-xs);
 }
 
 .content {
-  padding: var(--spacing-md);
-  min-width: 200px;
+    padding: var(--spacing-md);
+    min-width: 200px;
 }

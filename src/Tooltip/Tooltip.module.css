@@ -1,23 +1,29 @@
 .content {
-  background-color: var(--color-background-inverse);
-  color: var(--color-text-inverse);
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body-sm);
-  font-weight: var(--font-weight-regular);
-  line-height: var(--line-height-snug);
-  padding: var(--spacing-xs) var(--spacing-sm);
-  border-radius: var(--border-radius-sm);
-  box-shadow: var(--shadow-md);
-  max-width: 280px;
-  z-index: 100;
-  animation: tooltipFadeIn 0.1s ease;
+    background-color: var(--color-neutral-surface-inverse);
+    color: var(--color-neutral-text-inverse);
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body-sm);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-snug);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--shadow-md);
+    max-width: 280px;
+    z-index: 100;
+    animation: tooltipFadeIn 0.1s ease;
 }
 
 .arrow {
-  fill: var(--color-background-inverse);
+    fill: var(--color-neutral-surface-inverse);
 }
 
 @keyframes tooltipFadeIn {
-  from { opacity: 0; transform: scale(0.96); }
-  to { opacity: 1; transform: scale(1); }
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }

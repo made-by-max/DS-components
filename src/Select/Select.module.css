@@ -6,11 +6,11 @@
 }
 
 .label {
-  font-family: var(--typography-body-sm-font);
-  font-size: var(--typography-body-sm-size);
-  font-weight: var(--typography-body-sm-weight);
-  line-height: var(--typography-body-sm-line-height);
-  color: var(--color-text-primary);
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body-sm);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-snug);
+    color: var(--color-neutral-text-primary);
 }
 
 .trigger {
@@ -23,9 +23,9 @@
   font-size: var(--font-size-body);
   font-weight: var(--font-weight-regular);
   line-height: var(--line-height-snug);
-  color: var(--input-default-text-idle);
-  background-color: var(--input-default-bg-idle);
-  border: var(--border-width-sm) solid var(--input-default-border-idle);
+  color: var(--color-neutral-text-default);
+  background-color: var(--color-neutral-surface-default;
+  border: var(--border-width-sm) solid var(--color-neutral-border-default);
   border-radius: var(--border-radius-md);
   padding: var(--spacing-sm) var(--spacing-md);
   cursor: pointer;
@@ -33,40 +33,40 @@
   transition: border-color 0.15s ease;
 }
 
-.trigger:focus-visible {
+/*.trigger:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
-}
+}*/
 
 .trigger:hover:not([data-disabled]) {
-  border-color: var(--input-default-border-hover);
+  border-color: var(--color-neutral-border-strong);
 }
 
 .trigger:focus {
-  border-color: var(--input-default-border-focus);
+  border-color: var(--color-brand-border-default);
 }
 
 .trigger[data-placeholder] {
-  color: var(--input-default-text-placeholder);
+  color: var(--color-neutral-text-softer);
 }
 
 .trigger[data-disabled] {
-  background-color: var(--input-default-bg-disabled);
-  color: var(--input-default-text-disabled);
-  border-color: var(--input-default-border-disabled);
+  background-color: var(--color-neutral-surface-disabled);
+  color: var(--color-neutral-text-disabled);
+  border-color: var(--color-neutral-border-disabled);
   cursor: not-allowed;
 }
 
 .triggerIcon {
   display: flex;
   align-items: center;
-  color: var(--color-text-tertiary);
+  color: var(--color-neutral-text-softer);
   flex-shrink: 0;
 }
 
 .content {
-  background-color: var(--color-background-raised);
-  border: var(--border-width-sm) solid var(--color-border-default);
+  background-color: var(--color-neutral-surface-raised);
+  border: var(--border-width-sm) solid var(--color-neutral-border-default);
   border-radius: var(--border-radius-md);
   box-shadow: var(--shadow-md);
   overflow: hidden;
@@ -83,7 +83,7 @@
   font-family: var(--font-family-sans);
   font-size: var(--font-size-body-sm);
   font-weight: var(--font-weight-semibold);
-  color: var(--color-text-tertiary);
+  color: var(--color-neutral-text-softer);
   padding: var(--spacing-xs) var(--spacing-sm);
   letter-spacing: var(--letter-spacing-wide);
   text-transform: uppercase;
@@ -96,7 +96,7 @@
   gap: var(--spacing-sm);
   font-family: var(--font-family-sans);
   font-size: var(--font-size-body);
-  color: var(--color-text-primary);
+  color: var(--color-neutral-text-default);
   border-radius: var(--border-radius-sm);
   padding: var(--spacing-xs) var(--spacing-sm);
   cursor: pointer;
@@ -107,8 +107,8 @@
 
 .item:hover,
 .item[data-highlighted] {
-  background-color: var(--color-background-subtle);
-  color: var(--color-text-primary);
+  background-color: var(--color-neutral-surface-subtle);
+  color: var(--color-neutral-text-default);
 }
 
 .item[data-state='checked'] {
@@ -116,7 +116,7 @@
 }
 
 .item[data-disabled] {
-  color: var(--color-text-disabled);
+  color: var(--color-neutral-text-disabled);
   cursor: not-allowed;
   pointer-events: none;
 }
@@ -124,6 +124,6 @@
 .itemIndicator {
   display: flex;
   align-items: center;
-  color: var(--color-interactive-primary-default);
+  color: var(--color-brand-bg-default);
   flex-shrink: 0;
 }

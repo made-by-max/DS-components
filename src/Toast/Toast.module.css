@@ -1,111 +1,133 @@
 .viewport {
-  position: fixed;
-  bottom: var(--spacing-lg);
-  right: var(--spacing-lg);
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-sm);
-  width: 360px;
-  max-width: calc(100vw - var(--spacing-lg) * 2);
-  z-index: 100;
-  list-style: none;
-  margin: 0;
-  padding: 0;
+    position: fixed;
+    bottom: var(--spacing-lg);
+    right: var(--spacing-lg);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    width: 360px;
+    max-width: calc(100vw - var(--spacing-lg) * 2);
+    z-index: 100;
+    list-style: none;
+    margin: 0;
+    padding: 0;
 }
 
 .toast {
-  display: flex;
-  align-items: flex-start;
-  gap: var(--spacing-sm);
-  background-color: var(--color-background-raised);
-  border: var(--border-width-sm) solid var(--color-border-default);
-  border-radius: var(--border-radius-md);
-  box-shadow: var(--shadow-lg);
-  padding: var(--spacing-md);
-  animation: toastSlideIn 0.2s ease;
+    display: flex;
+    align-items: flex-start;
+    gap: var(--spacing-sm);
+    background-color: var(--color-neutral-bg-weak);
+    border: var(--border-width-sm) solid var(--color-neutral-border-default);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-lg);
+    padding: var(--spacing-md);
+    animation: toastSlideIn 0.2s ease;
 }
 
-.toast[data-state='closed'] {
-  animation: toastSlideOut 0.15s ease forwards;
+.toast[data-state="closed"] {
+    animation: toastSlideOut 0.15s ease forwards;
 }
 
 .body {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-xs);
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
 }
 
 .title {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body);
-  font-weight: var(--font-weight-semibold);
-  color: var(--color-text-primary);
-  line-height: var(--line-height-snug);
-  margin: 0;
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-neutral-text-default);
+    line-height: var(--line-height-snug);
+    margin: 0;
 }
 
 .description {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body-sm);
-  color: var(--color-text-secondary);
-  line-height: var(--line-height-normal);
-  margin: 0;
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body-sm);
+    color: var(--color-neutral-text-soft);
+    line-height: var(--line-height-normal);
+    margin: 0;
 }
 
 .action {
-  flex-shrink: 0;
+    flex-shrink: 0;
 }
 
 .close {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 24px;
-  height: 24px;
-  border-radius: var(--border-radius-sm);
-  border: none;
-  background: none;
-  color: var(--color-text-tertiary);
-  cursor: pointer;
-  flex-shrink: 0;
-  outline: none;
-  transition: background-color 0.15s ease, color 0.15s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: var(--border-radius-sm);
+    border: none;
+    background: none;
+    color: var(--color-neutral-text-softer);
+    cursor: pointer;
+    flex-shrink: 0;
+    outline: none;
+    transition:
+        background-color 0.15s ease,
+        color 0.15s ease;
 }
 
 .close:hover {
-  background-color: var(--color-background-subtle);
-  color: var(--color-text-primary);
+    background-color: var(--color-neutral-bg-subtle);
+    color: var(--color-neutral-text-default);
 }
 
-.close:focus-visible {
-  outline: 2px solid var(--color-border-focus);
-  outline-offset: 2px;
-}
+/*.close:focus-visible {
+    outline: 2px solid var(--color-border-focus);
+    outline-offset: 2px;
+}*/
 
 /* ── Variants ── */
 .success {
-  border-left: 3px solid var(--color-interactive-success-default);
+    border-left: 3px solid var(--color-success-border-default);
+    background-color: var(--color-success-bg-weak);
+    color: var(--color-success-text-default);
 }
 
 .danger {
-  border-left: 3px solid var(--color-interactive-danger-default);
+    border-left: 3px solid var(--color-danger-border-default);
+    background-color: var(--color-danger-bg-weak);
+    color: var(--color-danger-text-default);
 }
 
 .warning {
-  border-left: 3px solid var(--color-interactive-warning-default);
+    border-left: 3px solid var(--color-warning-border-default);
+    background-color: var(--color-warning-bg-weak);
+    color: var(--color-warning-text-default);
 }
 
 .information {
-  border-left: 3px solid var(--color-interactive-information-default);
+    border-left: 3px solid var(--color-information-border-default);
+    background-color: var(--color-information-bg-weak);
+    color: var(--color-information-text-default);
 }
 
 @keyframes toastSlideIn {
-  from { transform: translateX(calc(100% + var(--spacing-lg))); opacity: 0; }
-  to { transform: translateX(0); opacity: 1; }
+    from {
+        transform: translateX(calc(100% + var(--spacing-lg)));
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
 }
 
 @keyframes toastSlideOut {
-  from { transform: translateX(0); opacity: 1; }
-  to { transform: translateX(calc(100% + var(--spacing-lg))); opacity: 0; }
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(calc(100% + var(--spacing-lg)));
+        opacity: 0;
+    }
 }

@@ -1,83 +1,83 @@
 .wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: var(--spacing-xs);
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-xs);
 }
 
 .label {
-  font-family: var(--typography-body-sm-font);
-  font-size: var(--typography-body-sm-size);
-  font-weight: var(--typography-body-sm-weight);
-  line-height: var(--typography-body-sm-line-height);
-  color: var(--color-text-primary);
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body-sm);
+    font-weight: var(--font-weight-medium);
+    line-height: var(--line-height-snug);
+    color: var(--color-neutral-text-primary);
 }
 
 .input {
-  width: 100%;
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body);
-  font-weight: var(--font-weight-regular);
-  line-height: var(--line-height-snug);
-  border-radius: var(--border-radius-md);
-  border: var(--border-width-sm) solid;
-  padding: var(--spacing-sm) var(--spacing-md);
-  outline: none;
-  transition: border-color 0.15s ease;
-  appearance: none;
+    width: 100%;
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-snug);
+    border-radius: var(--border-radius-md);
+    border: var(--border-width-sm) solid;
+    padding: var(--spacing-sm) var(--spacing-md);
+    outline: none;
+    transition: border-color 0.15s ease;
+    appearance: none;
 }
 
-.input:focus-visible {
+/*.input:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
-}
+}*/
 
 /* default variant */
 .variantDefault {
-  background-color: var(--input-default-bg-idle);
-  color: var(--input-default-text-idle);
-  border-color: var(--input-default-border-idle);
+    background-color: var(--color-neutral-surface-default);
+    color: var(--color-neutral-text-default);
+    border-color: var(--color-neutral-border-input);
 }
 .variantDefault::placeholder {
-  color: var(--input-default-text-placeholder);
+    color: var(--color-neutral-text-softer);
 }
 .variantDefault:hover:not(:disabled) {
-  border-color: var(--input-default-border-hover);
+    border-color: var(--color-neutral-border-strong);
 }
 .variantDefault:focus {
-  border-color: var(--input-default-border-focus);
-  background-color: var(--input-default-bg-focus);
+    border-color: var(--color-brand-border-default);
+    background-color: var(--color-neutral-surface-default);
 }
 .variantDefault:disabled {
-  background-color: var(--input-default-bg-disabled);
-  color: var(--input-default-text-disabled);
-  border-color: var(--input-default-border-disabled);
-  cursor: not-allowed;
+    background-color: var(--color-neutral-surface-subtle);
+    color: var(--color-neutral-text-disabled);
+    border-color: var(--color-neutral-border-disabled);
+    cursor: not-allowed;
 }
 
 /* error variant */
 .error {
-  background-color: var(--input-error-bg-idle);
-  color: var(--input-error-text-idle);
-  border-color: var(--input-error-border-idle);
+    background-color: var(--color-neutral-surface-default);
+    color: var(--color-neutral-text-default);
+    border-color: var(--color-danger-border-default);
 }
 .error::placeholder {
-  color: var(--input-error-text-placeholder);
+    color: var(--color-neutral-text-softer);
 }
 .error:hover:not(:disabled) {
-  border-color: var(--input-error-border-hover);
+    border-color: var(--color-danger-border-default);
 }
 .error:focus {
-  border-color: var(--input-error-border-focus);
-  background-color: var(--input-error-bg-focus);
+    border-color: var(--color-danger-border-default);
+    background-color: var(--color-neutral-surface-default);
 }
 
 .helper {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body-sm);
-  color: var(--color-text-secondary);
-  line-height: var(--line-height-snug);
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body-sm);
+    color: var(--color-neutral-text-soft);
+    line-height: var(--line-height-snug);
 }
 
 .helperError {
-  color: var(--input-error-text-helper);
+    color: var(--color-danger-text-default);
 }

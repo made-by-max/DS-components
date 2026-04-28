@@ -5,11 +5,11 @@
 }
 
 .legend {
-  font-family: var(--typography-body-sm-font);
-  font-size: var(--typography-body-sm-size);
-  font-weight: var(--typography-body-sm-weight);
-  line-height: var(--typography-body-sm-line-height);
-  color: var(--color-text-primary);
+  font-family: var(--font-family-sans);
+  font-size: var(--font-size-body-sm);
+  font-weight: var(--font-weight-regular);
+  line-height: var(--line-height-normal);
+  color: var(--color-neutral-text-default);
   margin-bottom: var(--spacing-xs);
 }
 
@@ -29,8 +29,8 @@
   width: 18px;
   height: 18px;
   border-radius: var(--border-radius-full);
-  border: var(--border-width-md) solid var(--color-border-control);
-  background-color: var(--color-background-default);
+  border: var(--border-width-md) solid var(--color-neutral-border-control);
+  background-color: var(--color-neutral-surface-default);
   cursor: pointer;
   flex-shrink: 0;
   display: flex;
@@ -41,23 +41,23 @@
 }
 
 .radio:hover:not([data-disabled]) {
-  border-color: var(--color-border-focus);
-  background-color: var(--color-background-primary);
+  border-color: var(--color-brand-border-default);
+  background-color: var(--color-brand-bg-weak);
 }
 
 .radio[data-state='checked'] {
-  border-color: var(--color-interactive-primary-default);
-  background-color: var(--color-interactive-primary-default);
+  border-color: var(--color-brand-bg-subtle);
+  background-color: var(--color-brand-bg-subtle);
 }
 
-.radio:focus-visible {
+/*.radio:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
-}
+}*/
 
 .radio[data-disabled] {
-  border-color: var(--color-border-disabled);
-  background-color: var(--color-background-disabled);
+  border-color: var(--color-neutral-bg-disabled);
+  background-color: var(--color-neutral-surface-disabled;
   cursor: not-allowed;
 }
 
@@ -66,20 +66,22 @@
   width: 7px;
   height: 7px;
   border-radius: var(--border-radius-full);
-  background-color: var(--color-text-on-primary);
+  background-color: var(--color-neutral-text-on-primary);
 }
 
 .label {
-  font-family: var(--typography-body-sm-font);
-  font-size: var(--typography-body-sm-size);
-  font-weight: var(--typography-body-sm-weight);
-  line-height: var(--typography-body-sm-line-height);
-  color: var(--color-text-primary);
+
+        font-family: var(--font-family-sans);
+        font-size: var(--font-size-body-sm);
+        font-weight: var(--font-weight-medium);
+        line-height: var(--line-height-snug);
+        color: var(--color-neutral-text-primary);
+
   cursor: pointer;
   user-select: none;
 }
 
 .labelDisabled {
-  color: var(--color-text-disabled);
+  color: var(--color-neutral-text-disabled);
   cursor: not-allowed;
 }

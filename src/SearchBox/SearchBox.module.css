@@ -1,66 +1,67 @@
 .wrapper {
-  position: relative;
-  display: inline-flex;
-  align-items: center;
-  width: 100%;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    width: 100%;
 }
 
 .icon {
-  position: absolute;
-  left: var(--spacing-md);
-  display: flex;
-  align-items: center;
-  color: var(--color-text-placeholder);
-  pointer-events: none;
-  flex-shrink: 0;
+    position: absolute;
+    left: var(--spacing-md);
+    display: flex;
+    align-items: center;
+    color: var(--color-neutral-text-softer);
+    pointer-events: none;
+    flex-shrink: 0;
 }
 
 .input {
-  width: 100%;
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body);
-  font-weight: var(--font-weight-regular);
-  line-height: var(--line-height-snug);
-  color: var(--input-default-text-idle);
-  background-color: var(--input-default-bg-idle);
-  border: var(--border-width-sm) solid var(--input-default-border-idle);
-  border-radius: var(--border-radius-md);
-  padding: var(--spacing-sm) var(--spacing-md) var(--spacing-sm) calc(var(--spacing-md) + 16px + var(--spacing-sm));
-  outline: none;
-  transition: border-color 0.15s ease;
-  appearance: none;
+    width: 100%;
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--line-height-snug);
+    color: var(--color-neutral-text-default);
+    background-color: var(--color-neutral-surface-default);
+    border: var(--border-width-sm) solid var(--color-neutral-border-input);
+    border-radius: var(--border-radius-md);
+    padding: var(--spacing-sm) var(--spacing-md) var(--spacing-sm)
+        calc(var(--spacing-md) + 16px + var(--spacing-sm));
+    outline: none;
+    transition: border-color 0.15s ease;
+    appearance: none;
 }
 
 .input::placeholder {
-  color: var(--input-default-text-placeholder);
+    color: var(--color-neutral-text-softer);
 }
 
 .input::-webkit-search-decoration,
 .input::-webkit-search-cancel-button,
 .input::-webkit-search-results-button {
-  appearance: none;
+    appearance: none;
 }
 
 .input:hover:not(:disabled) {
-  border-color: var(--input-default-border-hover);
+    border-color: var(--color-neutral-border-strong);
 }
 
 .input:focus {
-  border-color: var(--input-default-border-focus);
+    border-color: var(--color-brand-border-default);
 }
 
-.input:focus-visible {
+/*.input:focus-visible {
   outline: 2px solid var(--color-border-focus);
   outline-offset: 2px;
-}
+}*/
 
 .wrapper:focus-within .icon {
-  color: var(--color-text-secondary);
+    color: var(--color-neutral-text-soft);
 }
 
 .input:disabled {
-  background-color: var(--input-default-bg-disabled);
-  color: var(--input-default-text-disabled);
-  border-color: var(--input-default-border-disabled);
-  cursor: not-allowed;
+    background-color: var(--color-neutral-surface-subtle);
+    color: var(--color-neutral-text-disabled);
+    border-color: var(--color-neutral-border-disabled);
+    cursor: not-allowed;
 }

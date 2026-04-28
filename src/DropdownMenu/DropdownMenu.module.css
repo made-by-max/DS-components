@@ -1,93 +1,99 @@
 .content {
-  background-color: var(--color-background-raised);
-  border: var(--border-width-sm) solid var(--color-border-default);
-  border-radius: var(--border-radius-md);
-  box-shadow: var(--shadow-md);
-  padding: var(--spacing-xs);
-  min-width: 180px;
-  z-index: 50;
-  animation: contentFadeIn 0.1s ease;
+    background-color: var(--color-neutral-surface-raised);
+    border: var(--border-width-sm) solid var(--color-neutral-border-default);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-md);
+    padding: var(--spacing-xs);
+    min-width: 180px;
+    z-index: 50;
+    animation: contentFadeIn 0.1s ease;
 }
 
 .item {
-  display: flex;
-  align-items: center;
-  gap: var(--spacing-sm);
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body);
-  color: var(--color-text-primary);
-  border-radius: var(--border-radius-sm);
-  padding: var(--spacing-xs) var(--spacing-sm);
-  cursor: pointer;
-  outline: none;
-  user-select: none;
-  transition: background-color 0.1s ease;
-  position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body);
+    color: var(--color-neutral-text-primary);
+    border-radius: var(--border-radius-sm);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    cursor: pointer;
+    outline: none;
+    user-select: none;
+    transition: background-color 0.1s ease;
+    position: relative;
 }
 
 .item:focus,
 .item[data-highlighted] {
-  background-color: var(--color-background-subtle);
-  color: var(--color-text-primary);
+    background-color: var(--color-neutral-surface-subtle);
+    color: var(--color-neutral-text-primary);
 }
 
 .item[data-disabled] {
-  color: var(--color-text-disabled);
-  cursor: not-allowed;
-  pointer-events: none;
+    color: var(--color-neutral-text-disabled);
+    cursor: not-allowed;
+    pointer-events: none;
 }
 
 .checkboxItem,
 .radioItem {
-  padding-left: var(--spacing-lg);
+    padding-left: var(--spacing-lg);
 }
 
 .itemIndicator {
-  position: absolute;
-  left: var(--spacing-sm);
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  color: var(--color-interactive-primary-default);
+    position: absolute;
+    left: var(--spacing-sm);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-brand-text-default);
 }
 
 .radioDot {
-  display: block;
-  width: 6px;
-  height: 6px;
-  border-radius: var(--border-radius-full);
-  background-color: var(--color-interactive-primary-default);
+    display: block;
+    width: 6px;
+    height: 6px;
+    border-radius: var(--border-radius-full);
+    background-color: var(--color-brand-bg-default);
 }
 
 .subTrigger {
-  justify-content: space-between;
+    justify-content: space-between;
 }
 
 .subChevron {
-  display: flex;
-  align-items: center;
-  color: var(--color-text-tertiary);
-  transform: rotate(-90deg);
+    display: flex;
+    align-items: center;
+    color: var(--color-neutral-text-softer);
+    transform: rotate(-90deg);
 }
 
 .label {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-body-sm);
-  font-weight: var(--font-weight-semibold);
-  color: var(--color-text-tertiary);
-  padding: var(--spacing-xs) var(--spacing-sm);
-  letter-spacing: var(--letter-spacing-wide);
-  text-transform: uppercase;
-  user-select: none;
+    font-family: var(--font-family-sans);
+    font-size: var(--font-size-body-sm);
+    font-weight: var(--font-weight-semibold);
+    color: var(--color-neutral-text-softer);
+    padding: var(--spacing-xs) var(--spacing-sm);
+    letter-spacing: var(--letter-spacing-wide);
+    text-transform: uppercase;
+    user-select: none;
 }
 
 .separator {
-  height: 1px;
-  background-color: var(--color-border-subtle);
-  margin: var(--spacing-xs) calc(-1 * var(--spacing-xs));
+    height: 1px;
+    background-color: var(--color-neutral-border-subtle);
+    margin: var(--spacing-xs) calc(-1 * var(--spacing-xs));
 }
 
 @keyframes contentFadeIn {
-  from { opacity: 0; transform: scale(0.97); }
-  to { opacity: 1; transform: scale(1); }
+    from {
+        opacity: 0;
+        transform: scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
 }
