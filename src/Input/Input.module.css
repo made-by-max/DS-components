@@ -9,7 +9,7 @@
     font-size: var(--font-size-body-sm);
     font-weight: var(--font-weight-medium);
     line-height: var(--line-height-snug);
-    color: var(--color-neutral-text-primary);
+    color: var(--color-neutral-text-default);
 }
 
 .input {

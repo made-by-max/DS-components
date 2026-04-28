@@ -44,7 +44,7 @@
 }
 
 .primary[data-state='on'] {
-  background-color: var(--color-neutral-surface-primary);
+  background-color: var(--color-neutral-surface-default);
   border-color: var(--color-brand-border-default);
   color: var(--color-brand-text-default);
 }

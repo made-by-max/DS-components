@@ -35,7 +35,7 @@
 
 .trigger:hover,
 .trigger[data-state="open"] {
-    color: var(--color-text-primary);
+    color: var(--color-neutral-text-default);
     background-color: var(--color-neutral-surface-subtle);
 }
 

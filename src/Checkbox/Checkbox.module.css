@@ -61,7 +61,7 @@
 }
 
 .root[data-disabled] .indicator {
-    color: var(--color-text-disabled);
+    color: var(--color-neutral-text-disabled);
 }
 
 .label {
@@ -75,7 +75,7 @@
 }
 
 .labelDisabled {
-    color: var(--color-text-disabled);
+    color: var(--color-neutral-text-disabled);
     cursor: not-allowed;
 }
 
@@ -101,12 +101,12 @@
     --_border-hover: var(--color-neutral-border-strong);
     --_border-checked: var(--color-neutral-bg-default);
     --_border-disabled: var(--color-neutral-border-disabled);
-    --_check-color: var(--color-text-inverse);
+    --_check-color: var(--color-neutral-text-inverse);
 }
 
 .variantDanger .root {
     --_bg-idle: var(--color-danger-bg-default);
-    --_bg-hover: var(--color-danger-bg-subtle);
+    --_bg-hover: var(--color-danger-bg-weak);
     --_bg-checked: var(--color-danger-bg-default);
     --_bg-disabled: var(--color-neutral-bg-disabled);
     --_border-idle: var(--color-danger-border-default);

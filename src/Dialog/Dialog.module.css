@@ -81,7 +81,7 @@
 
 .closeButton:hover {
     background-color: var(--color-neutral-surface-subtle);
-    color: var(--color-neutral-text-primary);
+    color: var(--color-neutral-text-default);
 }
 
 /*.closeButton:focus-visible {
