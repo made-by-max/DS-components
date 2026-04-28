@@ -3,7 +3,7 @@ import styles from './Card.module.css';
 
 const variantClass = {
   default: styles.variantDefault,
-  primary: styles.variantPrimary,
+  primary: styles.variantBrand,
   danger: styles.variantDanger,
 };
 

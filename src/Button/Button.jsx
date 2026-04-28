@@ -3,11 +3,11 @@ import { Slot } from '@radix-ui/react-slot';
 import styles from './Button.module.css';
 
 const variantClass = {
-  primary: styles.primary,
+  primary: styles.brand,
   danger: styles.danger,
-  default: styles.btnDefault,
-  'default-outline': styles.defaultOutline,
-  'primary-outline': styles.primaryOutline,
+  default: styles.btnNeutral,
+  'default-outline': styles.neutralOutline,
+  'primary-outline': styles.brandOutline,
   link: styles.link,
   ghost: styles.ghost,
 };

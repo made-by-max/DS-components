@@ -1,5 +1,5 @@
-import React from 'react';
-import '../src/globals.css';
+import React from "react";
+import "../../dist/base.css";
 
 /** @type { import('@storybook/react-vite').Preview } */
 const preview = {
@@ -10,7 +10,7 @@ const preview = {
         date: /Date$/i,
       },
     },
-    layout: 'padded',
+    layout: "padded",
   },
 };
 

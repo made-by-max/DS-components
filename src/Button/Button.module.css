@@ -51,7 +51,7 @@
 .brand {
     background-color: var(--color-brand-bg-default);
     color: var(--color-neutral-text-on-primary);
-    /*border-color: var(--button-primary-border-idle);*/
+    border-color: var(--color-brand-bg-default);
 }
 .brand:hover:not(:disabled) {
     background-color: var(--color-brand-bg-hover);
@@ -65,14 +65,14 @@
 .brand:disabled {
     background-color: var(--color-neutral-bg-disabled);
     color: var(--color-neutral-text-disabled);
-    /*border-color: var(--color-neutral-text-disabled);*/
+    border-color: var(--color-neutral-bg-disabled);
 }
 
 /* ── danger ── */
 .danger {
     background-color: var(--color-danger-bg-default);
     color: var(--color-neutral-text-on-primary);
-    /*border-color: var(--button-danger-border-idle);*/
+    border-color: var(--button-danger-border-idle);
 }
 .danger:hover:not(:disabled) {
     background-color: var(--color-danger-bg-hover);
@@ -86,14 +86,14 @@
 .danger:disabled {
     background-color: var(--color-neutral-bg-disabled);
     color: var(--color-neutral-text-disabled);
-    /*border-color: var(--color-neutral-text-disabled);*/
+    border-color: var(--color-neutral-bg-disabled);
 }
 
 /* ── default (neutral filled) ── */
 .btnNeutral {
     background-color: var(--color-neutral-bg-default);
     color: var(--color-neutral-text-on-primary);
-    /*border-color: var(--button-default-border-idle);*/
+    border-color: var(--button-default-border-idle);
 }
 .btnNeutral:hover:not(:disabled) {
     background-color: var(--color-neutral-bg-hover);
@@ -107,7 +107,7 @@
 .btnNeutral:disabled {
     background-color: var(--color-neutral-bg-disabled);
     color: var(--color-neutral-text-disabled);
-    /*border-color: var(--color-neutral-text-disabled);*/
+    border-color: var(--color-neutral-bg-disabled);
 }
 
 /* ── neutral-outline ── */
@@ -117,25 +117,25 @@
     border-color: var(--color-neutral-border-strong);
 }
 .neutralOutline:hover:not(:disabled) {
-    background-color: var(--color-neutral-bg-weak);
+    background-color: var(--color-neutral-bg-subtle);
     /*color: var(--button-default-outline-text-hover);*/
     border-color: var(--color-neutral-border-strong);
 }
 .neutralOutline:active:not(:disabled) {
-    background-color: var(--color-neutral-bg-weak);
+    background-color: var(--color-neutral-bg-disabled);
     border-color: var(--color-neutral-border-strong);
 }
 .neutralOutline:disabled {
     background-color: var(--color-neutral-bg-disabled);
     color: var(--color-neutral-text-disabled);
-    /*border-color: var(--color-neutral-text-disabled);*/
+    border-color: var(--color-neutral-bg-disabled);
 }
 
 /* ── brand-outline ── */
 .brandOutline {
     background-color: #ffffff;
     color: var(--color-brand-text-default);
-    border-color: var(--color-neutral-border-default);
+    border-color: var(--color-brand-border-default);
 }
 .brandOutline:hover:not(:disabled) {
     background-color: var(--color-brand-bg-weak);
@@ -143,20 +143,20 @@
     border-color: var(--color-brand-border-strong);*/
 }
 .brandOutline:active:not(:disabled) {
-    background-color: var(--color-brand-bg-weak);
-    border-color: var(--color-neutral-border-default);
+    background-color: var(--color-brand-bg-subtle);
+    /*border-color: var(--color-neutral-border-default);*/
 }
 .brandOutline:disabled {
     background-color: var(--color-neutral-bg-disabled);
     color: var(--color-neutral-text-disabled);
-    /*border-color: var(--color-neutral-text-disabled);*/
+    border-color: var(--color-neutral-bg-disabled);
 }
 
 /* ── link ── */
 .link {
-    background-color: none;
+    background-color: transparent;
     color: var(--color-brand-text-default);
-    /*border-color: none;*/
+    border-color: transparent;
     text-decoration: underline;
     border-radius: var(--border-radius-sm);
     padding-left: var(--spacing-xs);
@@ -175,16 +175,16 @@
 
 /* ── ghost ── */
 .ghost {
-    background-color: none;
+    background-color: transparent;
     color: var(--color-neutral-text-soft);
-    /*border-color: transparent;*/
+    border-color: transparent;
 }
 .ghost:hover:not(:disabled) {
-    background-color: var(--color-neutral-bg-weak);
+    background-color: var(--color-neutral-bg-subtle);
     color: var(--color-neutral-text-default);
 }
 .ghost:active:not(:disabled) {
-    background-color: var(--color-neutral-bg-weak);
+    background-color: var(--color-neutral-bg-disabled);
     color: var(--color-neutral-text-default);
 }
 .ghost:disabled {
