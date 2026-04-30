@@ -1,5 +1,5 @@
 import React from "react";
-import "../../dist/base.css";
+import "../../components/src/globals.css";
 
 /** @type { import('@storybook/react-vite').Preview } */
 const preview = {

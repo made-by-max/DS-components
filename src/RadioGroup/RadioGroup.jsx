@@ -30,7 +30,9 @@ export function RadioItem({ value, label, disabled, id }) {
         value={value}
         id={itemId}
         disabled={disabled}
-      />
+      >
+        <span className={styles.dot} aria-hidden="true" />
+      </RadixRadioGroup.Item>
       {label && (
         <label
           htmlFor={itemId}
